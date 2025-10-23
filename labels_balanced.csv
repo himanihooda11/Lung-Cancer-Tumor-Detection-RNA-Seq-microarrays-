@@ -1,0 +1,119 @@
+sample_id,pretty_id,class
+864c2830-c699-433c-bcba-20f0c692854a,TCGA-55-A490-01A,Primary Tumor
+c48eecc3-0099-4dd4-b319-f13ad65bdc7e,TCGA-49-6743-11A,Solid Tissue Normal
+1529d8e6-10d2-4e7c-bfb1-66820434c835,TCGA-91-A4BD-01A,Primary Tumor
+74b6cce1-6a5b-4f86-8f41-d842106bfe8f,TCGA-55-8085-01A,Primary Tumor
+46ef57a2-e2ce-4ffe-9ce8-c043c6065863,TCGA-55-6983-11A,Solid Tissue Normal
+f8cee5c6-bfd7-439d-8ba7-20ee2dfa5d68,TCGA-44-3396-11A,Solid Tissue Normal
+a4377fa6-f7e2-4289-ac2d-3cc87b6cc289,TCGA-44-2662-11A,Solid Tissue Normal
+29dd3ad7-f2c6-4abf-8e81-6734e4bd8a6a,TCGA-55-6968-11A,Solid Tissue Normal
+ca8dc4e0-e8d2-4574-b3a0-74b058bd2b96,TCGA-49-6761-11A,Solid Tissue Normal
+a71c722c-3483-4910-926d-c79b6c9a4e7d,TCGA-50-5933-11A,Solid Tissue Normal
+3aa81439-d4cc-41ef-9568-e6a11c8b1b52,TCGA-05-4433-01A,Primary Tumor
+eac45bfd-6795-47a4-8d6b-5a7c8bc76cd1,TCGA-49-4490-11A,Solid Tissue Normal
+2d99f93c-797e-49a5-8892-a4e31e17b9c3,TCGA-44-6778-11A,Solid Tissue Normal
+dba9c344-546c-49db-91df-abd25ae4b0cc,TCGA-55-6712-01A,Primary Tumor
+68b00cb6-4335-4c64-a3e0-0c29ed574480,TCGA-55-6972-01A,Primary Tumor
+54a00dd0-503f-471f-88e4-8d6fcdcf8483,TCGA-38-4632-11A,Solid Tissue Normal
+c36f84e5-8c59-46fe-af32-7f70684383b2,TCGA-55-6971-11A,Solid Tissue Normal
+03680aea-84a2-4775-bb9c-24f8c5907247,TCGA-62-A471-01A,Primary Tumor
+dc782ae2-13ec-4fcd-bae7-cafa8280d5ee,TCGA-44-6144-11A,Solid Tissue Normal
+e824e07e-86cd-43eb-8f36-c60f36194f3c,TCGA-49-4488-01A,Primary Tumor
+9ad544f6-b684-4a97-8d05-f812267962bb,TCGA-55-6969-11A,Solid Tissue Normal
+661b6fed-d56a-452b-adaa-4b48ee9f4dbb,TCGA-38-4625-11A,Solid Tissue Normal
+d8334fd5-d042-48b4-95f5-4d5e3c5166e9,TCGA-MP-A4TE-01A,Primary Tumor
+7cf36ebf-b16e-49ac-bcc4-b127b1f2a3da,TCGA-78-7536-01A,Primary Tumor
+736227d9-3cee-40ed-bdec-0e88968ef179,TCGA-44-6776-01A,Primary Tumor
+2e0c7cfb-2794-4c86-b43e-8215c39186d8,TCGA-05-4402-01A,Primary Tumor
+2ff24c33-39c6-4171-af42-f54e4ee8b021,TCGA-50-5935-11A,Solid Tissue Normal
+a4b8b2f2-6a56-4999-bd95-c2c8e4aa3bd0,TCGA-55-6972-11A,Solid Tissue Normal
+e6629c88-a050-41ed-afe7-e74255f4d3b1,TCGA-05-4425-01A,Primary Tumor
+41f852c7-01e8-46b3-8082-da2e00a4ef9d,TCGA-78-7166-01A,Primary Tumor
+9f01664c-19be-4841-afb4-297483d22ec8,TCGA-91-6847-11A,Solid Tissue Normal
+3f441cc8-98bd-4650-b5ad-19ae8542b666,TCGA-91-6829-11A,Solid Tissue Normal
+5d65e761-0cb3-4e52-b14f-79be5850dba4,TCGA-44-3398-11B,Solid Tissue Normal
+85feefbe-6aad-430b-a882-c71e4a5d1e07,TCGA-62-A46S-01A,Primary Tumor
+bbb426a9-806b-4417-a3cd-4dd1b0c87792,TCGA-55-6978-11A,Solid Tissue Normal
+53b14fb6-9f29-412a-921b-49e270fa2039,TCGA-55-6984-11A,Solid Tissue Normal
+94913b2f-256e-4487-90ed-2c9b3869ca6b,TCGA-50-5930-11A,Solid Tissue Normal
+a6298ad5-dd68-44f6-85cf-f1d2c7673aa3,TCGA-44-6777-11A,Solid Tissue Normal
+24079217-3899-4843-81fc-638293771d93,TCGA-49-6745-11A,Solid Tissue Normal
+55bbaa27-e618-48d6-bac3-80e9cfbcdf2c,TCGA-44-3919-01A,Primary Tumor
+e4988cad-67b9-41a6-9640-2226d6b7424a,TCGA-73-4676-11A,Solid Tissue Normal
+a03c9de0-7526-4942-8a7a-5fe03ea191f6,TCGA-49-6742-01A,Primary Tumor
+47fc2fd2-84ce-49e2-8481-407d7a639042,TCGA-55-7227-01A,Primary Tumor
+7666bfbe-6803-4b5d-b3b4-e9069fc4bea5,TCGA-62-A472-01A,Primary Tumor
+bd98b566-f179-4be8-8b4d-672149eedcba,TCGA-44-6145-11A,Solid Tissue Normal
+165dc9de-cc01-4ab4-8bbb-1050ea5dabca,HCM-CSHL-0807-C54-85B,Primary Tumor
+b0a1b626-c44b-4a95-b4a4-383fc63f8649,TCGA-NJ-A55O-01A,Primary Tumor
+9f0a9ce9-6258-4a82-84c1-dc017a7eb760,TCGA-99-7458-01A,Primary Tumor
+63a884f4-0d20-4cb5-b485-72e066b6490f,TCGA-62-A46O-01A,Primary Tumor
+7abd9747-a947-4b15-b51c-c82cda9f065c,TCGA-MN-A4N4-01A,Primary Tumor
+5a37129a-9672-4fda-8576-e7de1db7b2c2,TCGA-38-4627-11A,Solid Tissue Normal
+306febc7-f9b2-493a-9520-b9700d0f3e47,TCGA-64-1681-01A,Primary Tumor
+9c7f6057-8225-4447-adb3-aed12aa974ad,TCGA-49-6744-11A,Solid Tissue Normal
+56e9a740-ee72-4c10-a90d-921034141b42,TCGA-44-2665-11A,Solid Tissue Normal
+bdae198f-aedf-46cc-8156-c1ec37eac88f,TCGA-44-6147-11A,Solid Tissue Normal
+215f38d1-a17c-4189-97f6-ae20361b0f3f,TCGA-55-7816-01A,Primary Tumor
+6c20a899-c806-46d0-b744-a26e53a9cb45,TCGA-55-6985-11A,Solid Tissue Normal
+eeacf4ac-09cf-41a8-8066-c38a173e61b4,TCGA-55-7911-01A,Primary Tumor
+b0b5b05d-f782-449d-94cf-8fd74a4bd30c,TCGA-44-3917-01A,Primary Tumor
+4756b201-87c2-4428-b2cd-f933422fe8cf,TCGA-44-6148-11A,Solid Tissue Normal
+3baa9c28-dfb3-4ec3-9e3c-1d2f1421b00f,TCGA-55-A4DG-01A,Primary Tumor
+d72c21fe-ff33-4f1e-a138-420968f1daf4,TCGA-55-6971-01A,Primary Tumor
+e3339500-9481-4a24-a3b8-65b86dabc920,TCGA-NJ-A4YP-01A,Primary Tumor
+42be8d70-f8a0-49ea-94a9-58e320337843,TCGA-49-4487-01A,Primary Tumor
+2281a9d6-bd48-418a-9ad1-04b06a251e47,TCGA-05-4432-01A,Primary Tumor
+2f6e63bb-17bd-4b53-8666-45c7159aa1f4,TCGA-55-8090-01A,Primary Tumor
+bbbd3cd5-cfd3-418b-ab3a-243de430a5e1,TCGA-86-8281-01A,Primary Tumor
+1120d776-47df-4f72-862e-427d3c44dd43,TCGA-53-7624-01A,Primary Tumor
+359d07bf-89e3-49fd-8237-723ffb299cfb,TCGA-44-2661-11A,Solid Tissue Normal
+62cdda72-a90e-49e7-9423-24540d696049,TCGA-75-5146-01A,Primary Tumor
+cb6a3198-2662-4150-bee9-51b692968209,TCGA-50-5066-01A,Primary Tumor
+1a06f92b-21c5-4666-b666-8b9135a4482a,TCGA-55-6982-11A,Solid Tissue Normal
+ad62355a-f287-49b2-84a9-64c0f5847c20,TCGA-50-5936-11A,Solid Tissue Normal
+e0ff7e04-078a-46a4-ac8c-8a287c1d608e,TCGA-69-8254-01A,Primary Tumor
+d4778869-f3f2-481b-ab02-65a654128766,TCGA-44-2655-11A,Solid Tissue Normal
+81152340-ffac-4122-8b21-bef3a474a18e,TCGA-50-5939-11A,Solid Tissue Normal
+7b3f1e0a-2d0a-40a6-9ccd-deb403fd2f16,TCGA-73-4666-01A,Primary Tumor
+e6e83fd4-2f80-44e1-8dce-588a37308dbb,TCGA-38-4626-11A,Solid Tissue Normal
+75473987-65e2-43eb-a5bb-04cb7a40c902,TCGA-50-5932-11A,Solid Tissue Normal
+bb64143e-c48a-45c7-914b-4ec5bcea9e27,TCGA-91-6849-11A,Solid Tissue Normal
+94613d97-0a68-4212-beef-3c97a0b363ef,TCGA-50-5931-11A,Solid Tissue Normal
+f51ce896-53bf-4f3b-ac5f-a499b84a7add,TCGA-55-8506-01A,Primary Tumor
+b6d704be-2e8f-40cc-9c09-ffde6be5c814,TCGA-91-6835-11A,Solid Tissue Normal
+f700b996-2ccf-4f59-9249-da7f087054ba,TCGA-50-6595-11A,Solid Tissue Normal
+669ce970-42a3-4797-bf9c-0de40a021bbf,TCGA-78-7163-01A,Primary Tumor
+89bdfb20-8991-4bc4-b112-6e9be096b566,TCGA-55-6970-11A,Solid Tissue Normal
+7671d2c4-d6da-46d5-8ef0-baab496456d2,TCGA-91-6831-11A,Solid Tissue Normal
+df86c451-62c7-43bc-9b11-463181a5a98a,TCGA-44-5645-11A,Solid Tissue Normal
+87b32d0a-6e9c-466d-a563-688142d3df95,TCGA-55-8208-01A,Primary Tumor
+aab3583f-37ca-4f2f-8428-aa8eda2c2274,TCGA-55-6981-11A,Solid Tissue Normal
+55831884-c907-457d-bb2c-7c7b3f7c4cd1,TCGA-44-2668-11A,Solid Tissue Normal
+ea47f0f6-aad1-4149-afb6-2026f64935f5,TCGA-44-7662-01A,Primary Tumor
+8dbb93bd-bf45-4148-acdb-6609d5c4a1e3,TCGA-55-6975-11A,Solid Tissue Normal
+9940e2a8-6a68-4482-a1bc-2a6edb7d52cd,TCGA-78-8655-01A,Primary Tumor
+dcff773b-20f4-4c90-9a3f-78ef2e0f484e,TCGA-4B-A93V-01A,Primary Tumor
+5fa5664e-daf5-4082-8d39-703a5d650e43,TCGA-55-8301-01A,Primary Tumor
+4f00f94a-f0db-4840-a230-3bc9866bc184,TCGA-55-7573-01A,Primary Tumor
+e39f6bf6-2206-45f2-a1c0-81fc1d858fd2,TCGA-44-2657-11A,Solid Tissue Normal
+09fb135f-1c19-45d6-ae31-a8c32a0e06bf,TCGA-49-4512-11A,Solid Tissue Normal
+7cb19688-bac4-41bf-b69e-977ac0da0aa1,TCGA-38-A44F-01A,Primary Tumor
+3e752bb7-c91d-46f8-ba39-a40e26357b4d,TCGA-55-8091-01A,Primary Tumor
+0d1f21df-73b3-4dd0-9ad4-fd5c7a5d2424,TCGA-49-6742-11A,Solid Tissue Normal
+3f474548-c7b2-4d5e-9f8d-03c800a094fe,TCGA-55-6986-11A,Solid Tissue Normal
+df03bdab-42a9-4467-a767-b584bb60e926,TCGA-78-7146-01A,Primary Tumor
+c2371da5-868b-4788-91ec-c9d4bd8d8085,TCGA-78-7153-01A,Primary Tumor
+efb3bf8d-7d14-42d6-8845-e81af909d47f,TCGA-44-6146-11A,Solid Tissue Normal
+a8252e2f-1dbd-4f3c-9e11-599a33d6fd24,TCGA-55-6980-11A,Solid Tissue Normal
+bfecde55-3ed3-4977-899b-d7c22b6df15b,TCGA-93-7348-01A,Primary Tumor
+bbb70a6e-a91c-4c67-9ec0-b33185ab4f8d,TCGA-44-3396-01A,Primary Tumor
+fb60fc57-836c-42e1-bc96-042b82d1a878,TCGA-62-A46U-01A,Primary Tumor
+3ce6800e-9df0-45a7-9e18-7e141911e4e9,TCGA-55-6979-11A,Solid Tissue Normal
+927beddd-e0e7-4695-b744-79f27519389e,TCGA-55-8616-01A,Primary Tumor
+a5c19494-731c-4519-b8a7-b7307aea2f9c,TCGA-44-6776-11A,Solid Tissue Normal
+e6543906-a4e3-447c-8040-310979304204,TCGA-44-8117-01A,Primary Tumor
+2fe6f165-3396-4abd-a0cd-07968d826828,TCGA-91-6828-11A,Solid Tissue Normal
+cc481383-4ebf-410c-8dd7-ef0b117bd035,TCGA-62-8399-01A,Primary Tumor
+7c802f6c-03bd-4612-835f-c82f6b8f2137,TCGA-55-8207-01A,Primary Tumor
+e1a4e922-876b-45d1-8fb6-5d39dbf6ff60,TCGA-91-6836-11A,Solid Tissue Normal

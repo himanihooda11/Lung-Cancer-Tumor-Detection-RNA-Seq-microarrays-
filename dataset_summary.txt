@@ -1,0 +1,41 @@
+=== TCGA-LUAD RNA-Seq dataset summary ===
+Dataset: Balanced LUAD subset (59 vs 59)
+Counts file: counts_balanced.csv
+Labels file: labels_balanced.csv
+
+# Samples (total): 118
+  - Primary Tumor: 59
+  - Solid Tissue Normal: 59
+Balance (minority/majority): 1.000
+
+# Genes (rows): 60660
+Genes with CPM≥1 in ≥20% of samples (suggested keep): 17416
+Genes all-zero across samples: 5851
+
+Per-sample library sizes (sum of counts):
+count    1.180000e+02
+mean     4.513339e+07
+std      1.842594e+07
+min      2.003834e+07
+25%      3.042061e+07
+50%      3.854072e+07
+75%      5.901969e+07
+max      1.015322e+08
+dtype: float64
+
+Per-sample sparsity (fraction of zero counts):
+count    118.000
+mean       0.470
+std        0.039
+min        0.366
+25%        0.444
+50%        0.471
+75%        0.499
+max        0.557
+dtype: float64
+
+Outlier samples by library size (Tukey rule): 0
+
+Projects in sample sheet: TCGA-LUAD(600), HCMI-CMDC(4)
+Processing: STAR-Counts (GDC harmonized), classes derived from GDC sample sheet (Tissue Type + Tumor Descriptor).
+Suggested next steps: low-count gene filter → CPM → log1p → variance filter → stratified CV (class-weighted if using the full set).
